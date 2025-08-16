@@ -1,0 +1,157 @@
+{
+  "estadisticas": {
+    "total_estudiantes": 13,
+    "promedio_calificacion": 77.38,
+    "promedio_horas_estudio": 4.54,
+    "max_calificacion": 95.0,
+    "min_calificacion": 50.0,
+    "max_horas": 8,
+    "min_horas": 1,
+    "distribucion_genero": {
+      "Masculino": 8,
+      "Femenino": 5
+    }
+  },
+  "datos_tabla": [
+    {
+      "Nombre": "Alicia",
+      "Horas_Estudio": 5,
+      "Calificacion": 85.0,
+      "Genero": "Femenino"
+    },
+    {
+      "Nombre": "Bruno",
+      "Horas_Estudio": 3,
+      "Calificacion": 70.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Camila",
+      "Horas_Estudio": 8,
+      "Calificacion": 95.0,
+      "Genero": "Femenino"
+    },
+    {
+      "Nombre": "Diego",
+      "Horas_Estudio": 6,
+      "Calificacion": 88.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Elena",
+      "Horas_Estudio": 2,
+      "Calificacion": 60.0,
+      "Genero": "Femenino"
+    },
+    {
+      "Nombre": "Fernando",
+      "Horas_Estudio": 7,
+      "Calificacion": 90.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Gabriela",
+      "Horas_Estudio": 1,
+      "Calificacion": 50.0,
+      "Genero": "Femenino"
+    },
+    {
+      "Nombre": "Hector",
+      "Horas_Estudio": 4,
+      "Calificacion": 75.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Hector",
+      "Horas_Estudio": 4,
+      "Calificacion": 75.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Kandy",
+      "Horas_Estudio": 1,
+      "Calificacion": 70.0,
+      "Genero": "Femenino"
+    },
+    {
+      "Nombre": "Francisco",
+      "Horas_Estudio": 5,
+      "Calificacion": 90.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Brayan",
+      "Horas_Estudio": 5,
+      "Calificacion": 88.0,
+      "Genero": "Masculino"
+    },
+    {
+      "Nombre": "Andres",
+      "Horas_Estudio": 8,
+      "Calificacion": 70.0,
+      "Genero": "Masculino"
+    }
+  ],
+  "datos_graficos": {
+    "calificaciones": [
+      85.0,
+      70.0,
+      95.0,
+      88.0,
+      60.0,
+      90.0,
+      50.0,
+      75.0,
+      75.0,
+      70.0,
+      90.0,
+      88.0,
+      70.0
+    ],
+    "horas_estudio": [
+      5,
+      3,
+      8,
+      6,
+      2,
+      7,
+      1,
+      4,
+      4,
+      1,
+      5,
+      5,
+      8
+    ],
+    "generos": [
+      "Femenino",
+      "Masculino",
+      "Femenino",
+      "Masculino",
+      "Femenino",
+      "Masculino",
+      "Femenino",
+      "Masculino",
+      "Masculino",
+      "Femenino",
+      "Masculino",
+      "Masculino",
+      "Masculino"
+    ],
+    "nombres": [
+      "Alicia",
+      "Bruno",
+      "Camila",
+      "Diego",
+      "Elena",
+      "Fernando",
+      "Gabriela",
+      "Hector",
+      "Hector",
+      "Kandy",
+      "Francisco",
+      "Brayan",
+      "Andres"
+    ]
+  }
+}

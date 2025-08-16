@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Rendimiento Estudiantil</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>📊 Análisis de Rendimiento Estudiantil</h1>
+            <p>Dashboard interactivo para el análisis de datos educativos</p>
+        </header>
+
+        <!-- Estadísticas principales -->
+        <section class="stats-section">
+            <h2>📈 Estadísticas Generales</h2>
+            <div class="stats-grid" id="statsGrid">
+                <!-- Las estadísticas se cargarán dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Gráficos principales -->
+        <section class="charts-section">
+            <h2>📊 Visualizaciones</h2>
+            
+            <!-- Tabs para los gráficos -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="scatter">Dispersión</button>
+                <button class="tab-btn" data-tab="histogram">Histograma</button>
+                <button class="tab-btn" data-tab="gender">Por Género</button>
+                <button class="tab-btn" data-tab="correlation">Correlación</button>
+                <button class="tab-btn" data-tab="static">Gráficos Estáticos</button>
+            </div>
+
+            <!-- Contenido de los tabs -->
+            <div class="tab-content">
+                <div class="tab-pane active" id="scatter">
+                    <div class="chart-container">
+                        <div id="scatterPlot"></div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane" id="histogram">
+                    <div class="chart-container">
+                        <div id="histogramChart"></div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane" id="gender">
+                    <div class="chart-container">
+                        <div id="genderChart"></div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane" id="correlation">
+                    <div class="chart-container">
+                        <div id="correlationChart"></div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane" id="static">
+                    <div class="chart-container">
+                        <img id="staticImage" src="" alt="Gráficos estáticos" style="max-width: 100%; height: auto;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabla de datos -->
+        <section class="data-section">
+            <h2>📋 Datos Completos</h2>
+            <div class="table-container">
+                <table class="data-table" id="dataTable">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Horas de Estudio</th>
+                            <th>Calificación</th>
+                            <th>Género</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Los datos se cargarán dinámicamente -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Análisis de correlación -->
+        <section class="correlation-section">
+            <h2>🔍 Análisis de Correlación</h2>
+            <div class="correlation-info">
+                <div class="correlation-card">
+                    <h3>Coeficiente de Correlación</h3>
+                    <div class="correlation-value" id="correlationValue">-</div>
+                    <p>Relación entre horas de estudio y calificación</p>
+                </div>
+                <div class="correlation-card">
+                    <h3>Interpretación</h3>
+                    <div class="interpretation" id="interpretation">
+                        <p>Una correlación positiva indica que más horas de estudio se asocian con mejores calificaciones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Análisis de Datos Educativos. Desarrollado con Python, HTML, CSS y JavaScript.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
